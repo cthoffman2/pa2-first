@@ -1,0 +1,220 @@
+/* Design System – Navy & Gold (logo-aligned) */
+:root {
+  /* Colors */
+  --color-primary: #C8A567;
+  --color-primary-hover: #B8935A;
+  --color-secondary: #1E3A5F;
+  --color-accent: #B8935A;
+  --color-accent-hover: #A67C4A;
+
+  --color-neutral-50: #F5EFE0;
+  --color-neutral-100: #EDE6D9;
+  --color-neutral-200: #E2DED4;
+  --color-neutral-300: #C4BEB2;
+  --color-neutral-400: #94A3B8;
+  --color-neutral-500: #64748B;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+
+  --color-success: #22C55E;
+  --color-warning: #EAB308;
+  --color-error: #EF4444;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+
+  --text-h1: 2.5rem;
+  --text-h1-weight: 700;
+  --text-h2: 2rem;
+  --text-h2-weight: 600;
+  --text-h3: 1.5rem;
+  --text-h3-weight: 600;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+
+  /* Spacing (8px grid) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+
+  /* Component */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 12px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  --transition: 150ms ease;
+  --transition-slow: 200ms ease;
+  --ease: 200ms ease-in-out;
+  --ease-fast: 150ms ease-in-out;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-neutral-50);
+  color: var(--color-neutral-700);
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: var(--text-h1);
+  font-weight: var(--text-h1-weight);
+  color: var(--color-secondary);
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  font-size: var(--text-h2);
+  font-weight: var(--text-h2-weight);
+  color: var(--color-secondary);
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: var(--text-h3);
+  font-weight: var(--text-h3-weight);
+  color: var(--color-secondary);
+  letter-spacing: -0.015em;
+}
+
+p {
+  font-size: var(--text-body);
+}
+
+small, .text-small {
+  font-size: var(--text-small);
+  color: var(--color-neutral-500);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Base button styles – scale hover/active, smooth color */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform var(--ease), box-shadow var(--ease), background-color var(--ease), border-color var(--ease), color var(--ease);
+}
+button:hover {
+  transform: scale(1.02);
+}
+button:active {
+  transform: scale(0.98);
+}
+/* Primary-style buttons: subtle glow on hover */
+button.btn-primary,
+.session-card-actions button.edit,
+.session-card-actions button.book-button:not(:disabled),
+.login-btn,
+.auth-card button[type="submit"],
+.nav-user button,
+.page-header button,
+.quick-action-card,
+.dashboard-hero-cta {
+  transition: transform var(--ease), box-shadow var(--ease), background-color var(--ease), color var(--ease);
+}
+button.btn-primary:hover,
+.session-card-actions button.book-button:hover:not(:disabled),
+.login-btn:hover,
+.auth-card button[type="submit"]:hover,
+.nav-user button:hover,
+.page-header button:hover {
+  box-shadow: 0 2px 12px rgba(200, 165, 103, 0.4);
+}
+button:disabled {
+  transform: none;
+}
+
+/* Base input styles – smooth focus */
+input, select, textarea {
+  font-family: inherit;
+  font-size: var(--text-body);
+  border-radius: var(--radius-md);
+  transition: border-color var(--ease), box-shadow var(--ease);
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(200, 165, 103, 0.25);
+}
+
+/* Page enter – fade in content on load/route change */
+@keyframes pageFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.page-enter {
+  animation: pageFadeIn var(--ease) forwards;
+}
+
+/* Stagger list – children appear with slight delay */
+@keyframes staggerIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.stagger-list > * {
+  animation: staggerIn 0.25s ease-out backwards;
+}
+.stagger-list > *:nth-child(1) { animation-delay: 0.02s; }
+.stagger-list > *:nth-child(2) { animation-delay: 0.05s; }
+.stagger-list > *:nth-child(3) { animation-delay: 0.08s; }
+.stagger-list > *:nth-child(4) { animation-delay: 0.11s; }
+.stagger-list > *:nth-child(5) { animation-delay: 0.14s; }
+.stagger-list > *:nth-child(6) { animation-delay: 0.17s; }
+.stagger-list > *:nth-child(7) { animation-delay: 0.2s; }
+.stagger-list > *:nth-child(8) { animation-delay: 0.23s; }
+.stagger-list > *:nth-child(9) { animation-delay: 0.26s; }
+.stagger-list > *:nth-child(10) { animation-delay: 0.29s; }
+.stagger-list > *:nth-child(n+11) { animation-delay: 0.32s; }
+
+/* Badge base */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-small);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+}
+
+/* Toasts (react-hot-toast) – navy/gold theme, top-right, dismissible */
+[data-sonner-toast],
+[data-react-hot-toast] {
+  font-family: var(--font-sans) !important;
+}
+[data-type="success"] {
+  border-left: 4px solid var(--color-success) !important;
+}
+[data-type="error"] {
+  border-left: 4px solid var(--color-error) !important;
+}
+[data-type="loading"] {
+  border-left: 4px solid var(--color-primary) !important;
+}
+[data-type="blank"] {
+  border-left: 4px solid var(--color-secondary) !important;
+}

@@ -1,0 +1,217 @@
+.admin-pet-owners {
+  padding: 1.5rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.admin-pet-owners h1 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: var(--color-secondary);
+}
+
+.pet-owners-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.pet-owners-search {
+  flex: 1;
+  max-width: 320px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.pet-owners-search:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.filter-toggle {
+  padding: 0.5rem 1rem;
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.filter-toggle:hover,
+.filter-toggle.active {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.pet-owners-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  margin-bottom: 0.5rem;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.filter-group select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.pet-owners-table-wrap {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.pet-owners-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.pet-owners-table th,
+.pet-owners-table td {
+  padding: 0.4rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.pet-owners-table th {
+  font-weight: 600;
+  color: var(--color-secondary);
+  background: #f8f9fa;
+}
+
+.pet-owners-table tbody tr {
+  transition: background 0.15s;
+}
+
+.pet-owners-table tbody tr.clickable {
+  cursor: pointer;
+}
+
+.pet-owners-table tbody tr:hover {
+  background: #f0f4ff;
+}
+
+.pet-owners-table .name-cell {
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+.pet-owners-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #6c757d;
+  margin: 0;
+}
+
+/* Modal */
+.admin-pet-owners .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.owner-detail-modal {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 90%;
+  max-width: 480px;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--color-secondary);
+}
+
+.modal-close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 0 0.25rem;
+}
+
+.modal-close-btn:hover {
+  color: var(--color-secondary);
+}
+
+.detail-section {
+  margin-bottom: 1.25rem;
+}
+
+.detail-section h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #495057;
+}
+
+.detail-section p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.detail-section .muted {
+  color: #6c757d;
+  font-style: italic;
+}
+
+.detail-pets-list,
+.detail-bookings-list {
+  margin: 0.5rem 0 0 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.detail-pets-list li,
+.detail-bookings-list li {
+  margin-bottom: 0.35rem;
+}
+
+.detail-bookings-list {
+  max-height: 180px;
+  overflow-y: auto;
+}

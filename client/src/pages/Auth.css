@@ -1,0 +1,203 @@
+/* Shared auth (Register, etc.) */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-neutral-50);
+  padding: var(--space-4);
+}
+
+.auth-card {
+  background: white;
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Login: split screen */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+}
+
+.login-brand {
+  width: 40%;
+  background: linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-hover) 35%, var(--color-secondary) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+}
+
+.login-brand-logo {
+  width: 320px !important;
+  height: 320px !important;
+}
+
+.login-form-side {
+  width: 60%;
+  background: var(--color-neutral-50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+}
+
+.login-card {
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.login-card .form-group {
+  margin-bottom: var(--space-3);
+}
+
+.login-card .form-group input {
+  padding: var(--space-2) var(--space-3);
+}
+
+.login-btn {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  margin-top: var(--space-3);
+  background: var(--color-accent);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: var(--text-body);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 200ms ease-in-out, box-shadow 200ms ease-in-out, transform 200ms ease-in-out;
+}
+
+.login-btn:hover {
+  background: var(--color-accent-hover);
+  box-shadow: 0 2px 12px rgba(184, 147, 90, 0.4);
+  transform: scale(1.02);
+}
+.login-btn:active {
+  transform: scale(0.98);
+}
+
+.login-footer {
+  margin-top: var(--space-4);
+}
+
+.login-demo {
+  margin-top: var(--space-2);
+  font-size: 0.875rem;
+  color: var(--color-neutral-500);
+}
+
+@media (max-width: 900px) {
+  .login-page {
+    flex-direction: column;
+  }
+  .login-brand {
+    width: 100%;
+    min-height: 220px;
+    padding: var(--space-4);
+  }
+  .login-brand-logo {
+    width: 240px !important;
+    height: 240px !important;
+  }
+  .login-form-side {
+    width: 100%;
+    flex: 1;
+    padding: var(--space-4);
+  }
+}
+
+.auth-card h1 {
+  margin-bottom: var(--space-4);
+  color: var(--color-secondary);
+  text-align: center;
+  font-size: var(--text-h2);
+}
+
+.form-group {
+  margin-bottom: var(--space-2);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--space-1);
+  color: var(--color-secondary);
+  font-weight: 600;
+  font-size: var(--text-small);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: var(--space-2);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-md);
+  font-size: var(--text-body);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(200, 165, 103, 0.25);
+}
+
+.auth-card button {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--color-accent);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: var(--text-body);
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: var(--space-2);
+  transition: background 200ms ease-in-out, transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
+}
+
+.auth-card button:hover {
+  background-color: var(--color-accent-hover);
+  transform: scale(1.02);
+  box-shadow: 0 2px 12px rgba(184, 147, 90, 0.4);
+}
+.auth-card button:active {
+  transform: scale(0.98);
+}
+
+.error {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: var(--color-error);
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-2);
+  font-size: var(--text-small);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.auth-card p {
+  text-align: center;
+  margin-top: var(--space-2);
+  color: var(--color-neutral-500);
+  font-size: var(--text-small);
+}
+
+.auth-card a {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-card a:hover {
+  color: var(--color-primary-hover);
+}

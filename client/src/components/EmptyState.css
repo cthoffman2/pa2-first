@@ -1,0 +1,85 @@
+/* Navy/gold theme, centered, friendly */
+.empty-state {
+  text-align: center;
+  padding: var(--space-5) var(--space-4);
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.empty-state-icon {
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.9;
+}
+
+.empty-state-heading {
+  font-size: var(--text-h3);
+  font-weight: 600;
+  color: var(--color-secondary);
+  margin: 0 0 var(--space-2);
+  letter-spacing: -0.015em;
+}
+
+.empty-state-description {
+  font-size: var(--text-body);
+  color: var(--color-neutral-600);
+  line-height: 1.5;
+  margin: 0 0 var(--space-4);
+}
+
+.empty-state-cta {
+  margin-top: var(--space-3);
+}
+
+.empty-state-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: var(--text-body);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 200ms ease-in-out, transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
+}
+
+.empty-state-btn:hover {
+  background: var(--color-primary-hover);
+  transform: scale(1.02);
+  box-shadow: 0 2px 12px rgba(200, 165, 103, 0.4);
+}
+
+.empty-state-btn:active {
+  transform: scale(0.98);
+}
+
+/* Inline variant for dashboard cards (less padding) */
+.empty-state.inline {
+  padding: var(--space-4) var(--space-2);
+  max-width: none;
+}
+
+.empty-state.inline .empty-state-icon {
+  margin-bottom: var(--space-2);
+}
+
+.empty-state.inline .empty-state-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.empty-state.inline .empty-state-heading {
+  font-size: 1.15rem;
+}
+
+.empty-state.inline .empty-state-description {
+  font-size: var(--text-small);
+  margin-bottom: var(--space-3);
+}

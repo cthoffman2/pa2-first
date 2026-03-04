@@ -1,0 +1,14 @@
+/* Same circular crop as login: 103% scale, -1.5% margin */
+.app-logo-wrap {
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.app-logo-img {
+  width: 103%;
+  height: 103%;
+  object-fit: cover;
+  object-position: center;
+  margin: -1.5%;
+}

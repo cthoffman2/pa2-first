@@ -1,0 +1,213 @@
+/* Shimmer animation for skeleton loaders */
+@keyframes skeleton-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-neutral-100) 0%,
+    var(--color-neutral-200) 50%,
+    var(--color-neutral-100) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s ease-in-out infinite;
+  border-radius: var(--radius-md);
+}
+
+.skeleton-inline {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Stat card skeletons */
+.skeleton-stats {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.skeleton-stats--row {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 768px) {
+  .skeleton-stats--row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.skeleton-stat-card {
+  padding: var(--space-3) var(--space-2);
+  text-align: center;
+  border-radius: var(--radius-lg);
+  background: var(--color-neutral-100);
+}
+
+.skeleton-stat-card .skeleton {
+  margin: 0 auto;
+}
+
+.skeleton-stat-value {
+  height: 2rem;
+  width: 60%;
+  margin-bottom: var(--space-1);
+}
+
+.skeleton-stat-label {
+  height: 0.875rem;
+  width: 70%;
+}
+
+/* Card grid skeletons */
+.skeleton-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-3);
+}
+
+.skeleton-card {
+  background: white;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+
+.skeleton-card-title {
+  height: 1.35rem;
+  width: 70%;
+  margin-bottom: var(--space-2);
+}
+
+.skeleton-card-line {
+  height: 0.875rem;
+  margin-bottom: var(--space-1);
+}
+
+.skeleton-card-line:nth-child(2) { width: 90%; }
+.skeleton-card-line:nth-child(3) { width: 60%; }
+.skeleton-card-line:nth-child(4) { width: 75%; }
+
+/* Table skeleton */
+.skeleton-table-wrap {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-neutral-200);
+}
+
+.skeleton-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.skeleton-table th,
+.skeleton-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--color-neutral-200);
+}
+
+.skeleton-table th .skeleton,
+.skeleton-table td .skeleton {
+  height: 0.875rem;
+}
+
+.skeleton-table th .skeleton { width: 80px; }
+.skeleton-table td .skeleton { width: 100%; max-width: 140px; }
+
+.skeleton-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Chart placeholder */
+.skeleton-chart {
+  height: 260px;
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+/* List items (e.g. upcoming list, review list) */
+.skeleton-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skeleton-list-item {
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-neutral-200);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.skeleton-list-item:last-child {
+  border-bottom: none;
+}
+
+.skeleton-list-item .skeleton {
+  height: 0.875rem;
+}
+
+.skeleton-list-item .skeleton:first-child { flex: 1; max-width: 70%; }
+.skeleton-list-item .skeleton:last-child { width: 80px; flex: none; }
+
+/* Section title */
+.skeleton-section-title {
+  height: 1.25rem;
+  width: 180px;
+  margin-bottom: var(--space-3);
+}
+
+/* Pet card / quick card */
+.skeleton-pet-card {
+  background: white;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
+  text-align: center;
+}
+
+.skeleton-pet-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin: 0 auto var(--space-2);
+}
+
+.skeleton-pet-name {
+  height: 1rem;
+  width: 80%;
+  margin: 0 auto var(--space-1);
+}
+
+.skeleton-pet-breed {
+  height: 0.75rem;
+  width: 60%;
+  margin: 0 auto;
+}
+
+/* Mini stats (dashboard bottom) */
+.skeleton-stats-mini {
+  display: flex;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.skeleton-stat-mini {
+  text-align: center;
+}
+
+.skeleton-stat-mini .skeleton:first-child {
+  height: 1.5rem;
+  width: 36px;
+  margin: 0 auto var(--space-1);
+}
+
+.skeleton-stat-mini .skeleton:last-child {
+  height: 0.75rem;
+  width: 48px;
+  margin: 0 auto;
+}

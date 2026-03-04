@@ -1,0 +1,98 @@
+.admin-reviews {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.admin-reviews h1 {
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.admin-reviews-empty {
+  color: #7f8c8d;
+  padding: 2rem;
+}
+
+.flagged-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.flagged-review-card {
+  background: #fff8f0;
+  border: 1px solid #f39c12;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.flagged-review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.flagged-review-trainer {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.flagged-review-date {
+  font-size: 0.85rem;
+  color: #7f8c8d;
+}
+
+.flagged-review-rating {
+  color: #f39c12;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.flagged-review-text {
+  margin: 0.5rem 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.flagged-review-by {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.flagged-review-actions {
+  display: flex;
+  gap: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e9ecef;
+}
+
+.flagged-review-actions .btn-approve {
+  padding: 0.5rem 1rem;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.flagged-review-actions .btn-approve:hover {
+  background: #229954;
+}
+
+.flagged-review-actions .btn-delete {
+  padding: 0.5rem 1rem;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.flagged-review-actions .btn-delete:hover {
+  background: #c0392b;
+}
